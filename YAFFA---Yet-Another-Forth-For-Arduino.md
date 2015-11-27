@@ -7,6 +7,7 @@ I am writing YAFFA in an attempt to learn more about FORTH. After reviewing a nu
 ##Releases:
 ###0.6.1
 - Documentation cleanup. thanks to Dr. Hugh Sasse, BSc(Hons), PhD
+
 ###0.6
 - Fixed PROGMEM compilation errors do to new compiler in Arduino 1.6
 - Embedded the revision in to the compiled code.
@@ -15,6 +16,7 @@ I am writing YAFFA in an attempt to learn more about FORTH. After reviewing a nu
 - Updated TICK, WORD, and FIND to make use of primitive calls for to
   reduce code size.
 - Added word flag checks in dot_quote() and _s_quote().
+
 ###0.5 Initial Release:
 The initial release supports all core words in the draft standard except ">NUMBER". Though I don't guarantee I've implemented them all correctly ;-) Arduino specific words included are "pinMode", "pinRead", "pinWrite", "analogRead", "analogWrite", "eeRead", and "eeWrite"
 

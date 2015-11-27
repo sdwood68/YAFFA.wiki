@@ -5,10 +5,28 @@ YAFFA is a FORTH environment that runs on the Arduino Uno. It currently has a "w
 I am writing YAFFA in an attempt to learn more about FORTH. After reviewing a number for FORTH like programs for the Arduino and Atmel's ATMega micro-controllers I decided to write my own for a few reasons. First I wanted it written in C so that it would be portable, and more accessible to others. Second, the ones written in C, for Arduino, were very limited in the number of words supported.
 
 ##Releases:
+###0.6.1
+- Documentation cleanup. thanks to Dr. Hugh Sasse, BSc(Hons), PhD
+###0.6
+- Fixed PROGMEM compilation errors do to new compiler in Arduino 1.6
+- Embedded the revision in to the compiled code.
+- Revision is now displayed in greeting at start up.
+- the interpreter not clears the word flags before it starts.
+- Updated TICK, WORD, and FIND to make use of primitive calls for to
+  reduce code size.
+- Added word flag checks in dot_quote() and _s_quote().
 ###0.5 Initial Release:
 The initial release supports all core words in the draft standard except ">NUMBER". Though I don't guarantee I've implemented them all correctly ;-) Arduino specific words included are "pinMode", "pinRead", "pinWrite", "analogRead", "analogWrite", "eeRead", and "eeWrite"
 
 ##Frequently Asked Questions
+###How do I get started using YAFFA?
+- Download and extract the project into your sketchbook directory. If you don't know where that is open look under    "File->Preferences-> Sketchbook location". 
+- The directory containing the code must be called  "Yaffa". 
+- Once the directory is set up re-open the Arduino IDE, and look under "File->Scketchbook" for the YAFFA or Yaffa.
+- Yaffa only work on the Uno or Leonard boards.
+- In latest IDE (1.6.6) the compiler is giving errors for a number of functions declared static. you should be able to remove the word static from those functions and it should compile.
+- The compiler will produce warnings "Low memory available, stability problems may occur." This is expected since the almost all the memory is reserved for the Forth environment. What is left over is used for the C stack. depending on how recursive your Forth programs are you could run out of stack space.
+ 
 ###Is this a full interactive Forth, or some sort of cross compiler?
 This is an interactive Forth environment.
 

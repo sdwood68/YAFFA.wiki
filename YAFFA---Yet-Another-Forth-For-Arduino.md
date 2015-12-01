@@ -13,8 +13,7 @@ I am writing YAFFA in an attempt to learn more about FORTH. After reviewing a nu
 - Embedded the revision in to the compiled code.
 - Revision is now displayed in greeting at start up.
 - the interpreter not clears the word flags before it starts.
-- Updated TICK, WORD, and FIND to make use of primitive calls for to
-  reduce code size.
+- Updated TICK, WORD, and FIND to make use of primitive calls to reduce code size.
 - Added word flag checks in dot_quote() and _s_quote().
 
 ###0.5 Initial Release:
